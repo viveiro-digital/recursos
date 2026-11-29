@@ -17,7 +17,7 @@ Princípios para a governança de dados indígenas, publicados em 2018 pela Glob
 - **Responsabilidade** (*Responsibility*).
 - **Ética** (*Ethics*).
 
-Os princípios CARE complementam os princípios FAIR. Os FAIR tratam da abertura e do reuso de dados; os CARE tratam do direito das comunidades de decidir sobre o uso dos dados que as envolvem.
+Os princípios FAIR descrevem condições para encontrar, acessar, interoperar e reutilizar dados. Os princípios CARE orientam a governança de dados indígenas e reconhecem o direito das comunidades de decidir sobre o uso dos dados que as envolvem.
 
 ## Observações
 

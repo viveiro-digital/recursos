@@ -5,19 +5,17 @@ sidebar:
   order: 0
 ---
 
-<img src="assets/readme/viveiro-pattern.svg" alt="Padrão visual do Viveiro" width="100%" />
-
 ## Sobre
 
-Acervos digitais comunitários são conjuntos de documentos, imagens, áudios, vídeos, relatos e outros registros reunidos, cuidados ou compartilhados por comunidades. Eles podem guardar histórias, memórias, práticas culturais e formas de organização que muitas vezes ficam fora dos arquivos e instituições tradicionais.
+Acervos digitais comunitários reúnem documentos, imagens, áudios, vídeos, relatos e outros registros de uma comunidade. Eles guardam histórias, memórias, práticas culturais e formas de organização que costumam ficar fora dos arquivos institucionais.
 
-O Viveiro Digital é uma iniciativa em formação, nascida da experiência da Biblioteca de Zines. Seu objetivo é fortalecer as condições para que comunidades e pequenos projetos independentes de memória e arquivamento organizem, preservem e compartilhem seus próprios registros, mantendo autonomia sobre suas histórias e sobre a continuidade desse trabalho.
+O Viveiro Digital nasceu da experiência da Biblioteca de Zines. A iniciativa apoia comunidades e pequenos projetos independentes na organização, preservação e compartilhamento de seus registros, com autonomia sobre suas histórias e a continuidade desse trabalho.
 
-O projeto tem especial interesse em iniciativas de comunidades minoritárias e sub-representadas, cujas memórias enfrentam apagamento, invisibilidade ou pouco apoio institucional. Na escolha dos recursos, dá preferência a ferramentas e iniciativas de código aberto e software livre, gratuitas ou com custos acessíveis, sem deixar de registrar outras referências relevantes.
+O catálogo prioriza iniciativas de comunidades minoritárias e sub-representadas e recursos de código aberto, software livre, gratuitos ou de baixo custo. Também inclui outras referências relacionadas ao cuidado de acervos comunitários.
 
 ## O catálogo
 
-Neste site, você encontra um conjunto de recursos para organizar, preservar e compartilhar acervos digitais comunitários. O catálogo é montado de forma colaborativa e está sempre em atualização e construção. Reunimos referências de diferentes lugares: conteúdos do Brasil e de outros países, iniciativas públicas, coletivos, organizações sem fins lucrativos e recursos voltados a comunidades sub-representadas, inclusive no campo do arquivamento. Cada entrada traz um link para a fonte oficial. O conteúdo está em português, salvo indicação na entrada, e a inclusão de um recurso não indica parceria ou endosso.
+O catálogo reúne recursos para organizar, preservar e compartilhar acervos digitais comunitários. As referências incluem materiais do Brasil e de outros países, iniciativas públicas, coletivos e organizações sem fins lucrativos. Cada entrada inclui um link para a fonte oficial. O conteúdo está em português, salvo indicação na própria entrada. A inclusão de um recurso não indica parceria ou endosso.
 
 O repositório é público, aberto e gratuito para consultar e contribuir. Para sugerir ou acrescentar um recurso, consulte [Como contribuir](https://github.com/viveiro-digital/recursos/blob/main/CONTRIBUTING.md).
 
@@ -27,7 +25,7 @@ As categorias organizam os recursos por etapa de trabalho.
 
 ### Acesso, direitos e acessibilidade
 
-Leis e guias para compartilhar um acervo sem ignorar direitos, privacidade ou as diferentes formas de acesso das pessoas.
+Leis e guias sobre direitos autorais, privacidade e acessibilidade.
 
 - [Lei nº 13.709/2018 — LGPD](acesso-direitos-e-acessibilidade/lei-13709-lgpd.md): lei que regula o tratamento de dados pessoais no Brasil.
 - [Lei nº 9.610/1998 — direitos autorais](acesso-direitos-e-acessibilidade/lei-9610-direitos-autorais.md): lei que define autoria, direitos sobre obras e usos permitidos sem autorização.
@@ -36,7 +34,7 @@ Leis e guias para compartilhar um acervo sem ignorar direitos, privacidade ou as
 
 ### Catalogação e repositórios
 
-Ferramentas e plataformas para registrar o que existe no acervo, organizar essas informações e criar um lugar onde a própria comunidade e outras pessoas possam fazer buscas.
+Ferramentas para descrever, organizar e publicar acervos para consulta.
 
 - [ArchivesSpace](catalogacao-e-repositorios/archivesspace.md): aplicação livre para gestão, descrição e acesso a arquivos, manuscritos e objetos digitais.
 - [AtoM — Access to Memory](catalogacao-e-repositorios/atom.md): software livre para descrição arquivística e acesso a acervos pela web.
@@ -51,7 +49,7 @@ Ferramentas e plataformas para registrar o que existe no acervo, organizar essas
 
 ### Exemplos de acervos e projetos
 
-Sites, museus, bibliotecas e outros projetos que preservam e apresentam as histórias de diferentes comunidades, mostrando possibilidades para quem está criando ou fortalecendo um acervo.
+Sites, museus, bibliotecas e projetos que preservam e apresentam histórias de diferentes comunidades.
 
 - [Acervo da Laje](exemplos-de-acervos/acervo-da-laje.md): espaço de memória, arte e pesquisa sobre o Subúrbio Ferroviário de Salvador e suas comunidades negras e periféricas.
 - [Archivo de la Memoria Trans](exemplos-de-acervos/archivo-memoria-trans.md): arquivo comunitário argentino que preserva memórias e documentos da comunidade trans.
@@ -84,7 +82,7 @@ Sites, museus, bibliotecas e outros projetos que preservam e apresentam as hist�
 
 ### Metadados e integração
 
-Formas padronizadas de registrar informações sobre um arquivo — como autor, data, assunto e formato — e de fazer sistemas trocarem esses dados, para que os materiais sejam encontrados, contextualizados e conectados.
+Padrões para descrever arquivos e trocar metadados entre sistemas.
 
 - [BagIt — RFC 8493](metadados-e-integracao/bagit.md): formato de empacotamento de arquivos com verificação de integridade.
 - [DCMI Metadata Terms (Dublin Core)](metadados-e-integracao/dcmi-metadata-terms.md): vocabulário de metadados com 15 elementos básicos para descrever materiais.
@@ -113,7 +111,7 @@ Documentos para decidir o que preservar, por quanto tempo, quem será responsáv
 
 ### Preservação digital
 
-Guias e ferramentas para manter arquivos digitais abrindo, identificáveis e compreensíveis mesmo quando os programas e equipamentos mudam, para que os registros continuem acessíveis ao longo do tempo.
+Guias e ferramentas para identificar, manter e acessar arquivos digitais ao longo do tempo.
 
 - [Awesome Digital Preservation](preservacao-digital/awesome-digital-preservation.md): lista colaborativa de recursos de preservação digital.
 - [BNDigital — preservação digital](preservacao-digital/bndigital-preservacao-digital.md): página da BNDigital sobre suas práticas de preservação digital.
@@ -131,7 +129,7 @@ Guias e ferramentas para manter arquivos digitais abrindo, identificáveis e com
 
 ### Recursos para acervos comunitários
 
-Textos, guias e organizações que ajudam comunidades a decidir como seus registros serão descritos, acessados, protegidos e preservados, mantendo a autonomia sobre suas próprias histórias.
+Textos, guias e organizações sobre descrição, acesso, proteção e preservação de acervos comunitários.
 
 - [Guidelines for Accessible Archives for People with Disabilities](recursos-para-acervos/accessible-archives-disabilities.md): diretrizes para tornar serviços, espaços e práticas arquivísticas acessíveis a pessoas com deficiência.
 - [Acervos Digitais e Pesquisa — FAU/USP](recursos-para-acervos/acervos-digitais-e-pesquisa-fau-usp.md): projeto de pesquisa da FAU/USP sobre organização, gestão e acesso a acervos digitais.
@@ -157,7 +155,7 @@ Textos, guias e organizações que ajudam comunidades a decidir como seus regist
 
 ### Tratamento de arquivos
 
-Ferramentas para trabalhar diretamente com os arquivos: identificar formatos, extrair informações, converter, conferir, organizar e fazer cópias, para que o acervo possa ser cuidado e preservado.
+Ferramentas para identificar, descrever, converter, conferir, organizar e copiar arquivos.
 
 - [Apache Tika](tratamento-de-arquivos/apache-tika.md): kit de ferramentas para detectar formatos e extrair metadados e texto de arquivos digitais.
 - [ArchiveBox](tratamento-de-arquivos/archivebox.md): aplicação autohospedável para preservar páginas web em formatos como HTML, PDF, PNG, texto e WARC.

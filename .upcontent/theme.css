@@ -2,4 +2,23 @@
   --sl-color-accent-low: #f5e8d8;
   --sl-color-accent: #fe4409;
   --sl-color-accent-high: #1c1c1c;
+  --sl-content-width: 52rem;
+  --sl-sidebar-width: 17rem;
+}
+
+.sl-markdown-content :is(h1, h2, h3) {
+  letter-spacing: -0.025em;
+  text-wrap: balance;
+}
+
+.sl-markdown-content a {
+  text-decoration-thickness: 0.08em;
+  text-underline-offset: 0.18em;
+}
+
+.sl-markdown-content a:focus-visible,
+.sidebar-content a:focus-visible {
+  outline: 2px solid var(--sl-color-accent);
+  outline-offset: 3px;
+  border-radius: 2px;
 }
