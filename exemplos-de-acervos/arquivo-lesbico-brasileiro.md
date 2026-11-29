@@ -1,6 +1,6 @@
 ---
 title: "Arquivo Lésbico Brasileiro"
-description: "Arquivo que preserva e amplia o acesso a registros históricos das comunidades lésbicas no Brasil."
+description: "Arquivo de registros históricos das comunidades lésbicas no Brasil."
 type: acervo
 tags: [exemplos-de-acervos]
 created: 2026-10-11
