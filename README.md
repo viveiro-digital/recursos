@@ -13,7 +13,7 @@ _If you want to know more, use your browser's translate function — as everyone
 
 ## Sobre
 
-O Viveiro Digital é uma iniciativa em formação, nascida da experiência da Biblioteca de Zines. Seu objetivo é fortalecer as condições para que comunidades e pequenos projetos independentes de memória e arquivamento organizem, preservem e compartilhem seus próprios registros, mantendo autonomia sobre suas histórias e sobre a continuidade desse trabalho.
+O [Viveiro Digital](https://viveiro-digital.github.io/) é uma iniciativa em formação, nascida da experiência da Biblioteca de Zines. Seu objetivo é fortalecer as condições para que comunidades e pequenos projetos independentes de memória e arquivamento organizem, preservem e compartilhem seus próprios registros, mantendo autonomia sobre suas histórias e sobre a continuidade desse trabalho.
 
 O projeto tem especial interesse em iniciativas de comunidades minoritárias e sub-representadas, cujas memórias enfrentam apagamento, invisibilidade ou pouco apoio institucional. Na escolha dos recursos, dá preferência a ferramentas e iniciativas de código aberto e software livre, gratuitas ou com custos acessíveis, sem deixar de registrar outras referências relevantes.
 

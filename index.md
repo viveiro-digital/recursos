@@ -9,7 +9,7 @@ sidebar:
 
 Acervos digitais comunitários reúnem documentos, imagens, áudios, vídeos, relatos e outros registros de uma comunidade. Eles guardam histórias, memórias, práticas culturais e formas de organização que costumam ficar fora dos arquivos institucionais.
 
-O Viveiro Digital nasceu da experiência da Biblioteca de Zines. A iniciativa apoia comunidades e pequenos projetos independentes na organização, preservação e compartilhamento de seus registros, com autonomia sobre suas histórias e a continuidade desse trabalho.
+O [Viveiro Digital](https://viveiro-digital.github.io/) nasceu da experiência da Biblioteca de Zines. A iniciativa apoia comunidades e pequenos projetos independentes na organização, preservação e compartilhamento de seus registros, com autonomia sobre suas histórias e a continuidade desse trabalho.
 
 O catálogo prioriza iniciativas de comunidades minoritárias e sub-representadas e recursos de código aberto, software livre, gratuitos ou de baixo custo. Também inclui outras referências relacionadas ao cuidado de acervos comunitários.
 
